@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trinity Driving School — Drive Your Future with Confidence</title>
+  <meta name="description"
+    content="Trinity Driving School offers professional driving courses with expert instructors. Learn to drive with confidence in a modern, supportive environment." />
+  <meta name="keywords"
+    content="driving school, driving lessons, learn to drive, driving courses, Trinity Driving School" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <img src="assests/logo.webp" alt="Trinity Driving School" class="logo-img" />
+        <span class="logo-text">Trinity<span class="logo-accent">DS</span></span>
+      </a>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="why-us.html" class="nav-link">Why Us</a></li>
+        <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta-btn">Enroll Now</a></li>
+      </ul>
+      <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="hero" class="hero-section">
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-glass-card animate-on-scroll fade-up">
+        <div class="hero-badge">
+          <i class="fas fa-certificate"></i>
+          <span>NTSA Accredited Training</span>
+        </div>
+        <h1 class="hero-title">
+          Drive Your Future<br />
+          with <span class="gradient-text">Confidence</span>
+        </h1>
+        <p class="hero-subtitle">
+          Professional driving education with expert instructors, modern vehicles, and a proven track record of success.
+          Start your journey to safe, confident driving today.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <i class="fas fa-graduation-cap"></i>
+            <span>Enroll Now</span>
+          </a>
+          <a href="services.html" class="btn btn-secondary">
+            <i class="fas fa-book-open"></i>
+            <span>View Services</span>
+          </a>
+        </div>
+        <div class="hero-stats-mini">
+          <div class="hero-stat-item">
+            <strong>15K+</strong>
+            <span>Graduates</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat-item">
+            <strong>98%</strong>
+            <span>Pass Rate</span>
+          </div>
+          <div class="hero-stat-divider"></div>
+          <div class="hero-stat-item">
+            <strong>20+</strong>
+            <span>Years</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section about-section">
+    <div class="section-bg-decoration">
+      <div class="bg-circle bg-circle-1"></div>
+      <div class="bg-circle bg-circle-2"></div>
+    </div>
+    <div class="container">
+      <div class="section-header animate-on-scroll fade-up">
+        <h2 class="section-title">Welcome to <span class="gradient-text">Trinity Driving School</span></h2>
+        <p class="section-subtitle">Empowering drivers since 2005 with world-class instruction and a commitment to road
+          safety excellence.</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-card glass-card animate-on-scroll fade-up" style="--delay: 0.1s">
+          <div class="about-icon-wrapper">
+            <i class="fas fa-shield-alt"></i>
+          </div>
+          <h3>Safety First</h3>
+          <p>Our curriculum prioritizes defensive driving techniques and road safety awareness, ensuring every student
+            becomes a responsible driver.</p>
+        </div>
+        <div class="about-card glass-card animate-on-scroll fade-up" style="--delay: 0.2s">
+          <div class="about-icon-wrapper">
+            <i class="fas fa-user-tie"></i>
+          </div>
+          <h3>Expert Instructors</h3>
+          <p>Our certified instructors bring decades of combined experience, providing personalized coaching tailored to
+            each student's learning pace.</p>
+        </div>
+        <div class="about-card glass-card animate-on-scroll fade-up" style="--delay: 0.3s">
+          <div class="about-icon-wrapper">
+            <i class="fas fa-car"></i>
+          </div>
+          <h3>Modern Fleet</h3>
+          <p>Train in our well-maintained, dual-controlled modern vehicles equipped with the latest safety features for
+            a comfortable learning experience.</p>
+        </div>
+        <div class="about-card glass-card animate-on-scroll fade-up" style="--delay: 0.4s">
+          <div class="about-icon-wrapper">
+            <i class="fas fa-certificate"></i>
+          </div>
+          <h3>Certified Programs</h3>
+          <p>Our nationally accredited programs meet the highest standards, giving you the credentials employers and
+            insurers recognize.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section id="services" class="section courses-section">
+    <div class="container">
+      <div class="section-header animate-on-scroll fade-up">
+        <span class="section-tag"><i class="fas fa-cogs"></i> Our Services</span>
+        <h2 class="section-title">Tailored <span class="gradient-text">Training Programs</span></h2>
+        <p class="section-subtitle">From motorcycles to PSV vehicles — comprehensive training for every license
+          category.</p>
+      </div>
+      <div class="courses-grid">
+        <!-- Category A - Motorcycle -->
+        <div class="course-card glass-card animate-on-scroll fade-up" style="--delay: 0.1s">
+          <div class="course-badge">Category A</div>
+          <div class="course-icon">
+            <i class="fas fa-motorcycle"></i>
+          </div>
+          <h3 class="course-title">Motorcycle</h3>
+          <p class="course-desc">Comprehensive training for all types of motorcycles and three-wheelers.</p>
+          <ul class="course-features">
+            <li><i class="fas fa-check-circle"></i> A2 — Motorcycle Riding</li>
+            <li><i class="fas fa-check-circle"></i> A3 — Three Wheelers (TukTuk)</li>
+            <li><i class="fas fa-check-circle"></i> Professional certification</li>
+            <li><i class="fas fa-check-circle"></i> Road safety training</li>
+          </ul>
+          <div class="course-footer">
+            <a href="services.html" class="btn btn-primary btn-sm">View Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Category B - Saloon Cars -->
+        <div class="course-card glass-card featured animate-on-scroll fade-up" style="--delay: 0.2s">
+          <div class="course-badge featured-badge">Most Popular</div>
+          <div class="course-icon">
+            <i class="fas fa-car-side"></i>
+          </div>
+          <h3 class="course-title">Saloon Cars</h3>
+          <p class="course-desc">Master the art of driving light vehicles with our expert instructors.</p>
+          <ul class="course-features">
+            <li><i class="fas fa-check-circle"></i> B1 — Automatic Transmission</li>
+            <li><i class="fas fa-check-circle"></i> B2 — Manual Transmission</li>
+            <li><i class="fas fa-check-circle"></i> Defensive driving techniques</li>
+            <li><i class="fas fa-check-circle"></i> Mock test preparation</li>
+          </ul>
+          <div class="course-footer">
+            <a href="services.html" class="btn btn-primary btn-sm">View Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Category C - Trucks -->
+        <div class="course-card glass-card animate-on-scroll fade-up" style="--delay: 0.3s">
+          <div class="course-badge">Category C</div>
+          <div class="course-icon">
+            <i class="fas fa-truck"></i>
+          </div>
+          <h3 class="course-title">Trucks</h3>
+          <p class="course-desc">Professional truck driving courses for commercial driving careers.</p>
+          <ul class="course-features">
+            <li><i class="fas fa-check-circle"></i> C1 — Light Trucks</li>
+            <li><i class="fas fa-check-circle"></i> C2 — Medium Trucks</li>
+            <li><i class="fas fa-check-circle"></i> Commercial license prep</li>
+            <li><i class="fas fa-check-circle"></i> Cargo handling basics</li>
+          </ul>
+          <div class="course-footer">
+            <a href="services.html" class="btn btn-primary btn-sm">View Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <!-- Category D - PSV -->
+        <div class="course-card glass-card animate-on-scroll fade-up" style="--delay: 0.4s">
+          <div class="course-badge">Category D</div>
+          <div class="course-icon">
+            <i class="fas fa-bus-alt"></i>
+          </div>
+          <h3 class="course-title">PSV</h3>
+          <p class="course-desc">Public Service Vehicle training for professional drivers.</p>
+          <ul class="course-features">
+            <li><i class="fas fa-check-circle"></i> B3 — Professional 7-Seater</li>
+            <li><i class="fas fa-check-circle"></i> D1 — 14-Seater (Matatu)</li>
+            <li><i class="fas fa-check-circle"></i> D2 — 33-Seater (Mini-bus)</li>
+            <li><i class="fas fa-check-circle"></i> Passenger safety protocols</li>
+          </ul>
+          <div class="course-footer">
+            <a href="services.html" class="btn btn-primary btn-sm">View Details <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta animate-on-scroll fade-up" style="text-align: center; margin-top: 48px;">
+        <a href="services.html" class="btn btn-secondary"><i class="fas fa-th-list"></i> <span>View All
+            Services</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why-us" class="section why-section">
+    <div class="section-bg-decoration">
+      <div class="bg-circle bg-circle-3"></div>
+      <div class="bg-circle bg-circle-4"></div>
+    </div>
+    <div class="container">
+      <div class="section-header animate-on-scroll fade-up">
+        <span class="section-tag"><i class="fas fa-star"></i> Why Choose Us</span>
+        <h2 class="section-title">The Trinity <span class="gradient-text">Advantage</span></h2>
+        <p class="section-subtitle">Numbers don't lie. Here's why thousands of students trust Trinity Driving School.
+        </p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card glass-card animate-on-scroll fade-up" style="--delay: 0.1s">
+          <div class="stat-glow"></div>
+          <div class="stat-icon"><i class="fas fa-users"></i></div>
+          <div class="stat-number" data-target="15000">0</div>
+          <div class="stat-label">Successful Graduates</div>
+        </div>
+        <div class="stat-card glass-card animate-on-scroll fade-up" style="--delay: 0.2s">
+          <div class="stat-glow"></div>
+          <div class="stat-icon"><i class="fas fa-percentage"></i></div>
+          <div class="stat-number" data-target="98">0</div>
+          <div class="stat-label">First-Time Pass Rate</div>
+        </div>
+        <div class="stat-card glass-card animate-on-scroll fade-up" style="--delay: 0.3s">
+          <div class="stat-glow"></div>
+          <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+          <div class="stat-number" data-target="50">0</div>
+          <div class="stat-label">Expert Instructors</div>
+        </div>
+        <div class="stat-card glass-card animate-on-scroll fade-up" style="--delay: 0.4s">
+          <div class="stat-glow"></div>
+          <div class="stat-icon"><i class="fas fa-calendar-check"></i></div>
+          <div class="stat-number" data-target="20">0</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+      </div>
+      <div class="features-row animate-on-scroll fade-up">
+        <div class="feature-item glass-card">
+          <i class="fas fa-map-marker-alt"></i>
+          <h4>Multi-Location</h4>
+          <p>Convenient centers across the city</p>
+        </div>
+        <div class="feature-item glass-card">
+          <i class="fas fa-headset"></i>
+          <h4>24/7 Support</h4>
+          <p>Always here to help you succeed</p>
+        </div>
+        <div class="feature-item glass-card">
+          <i class="fas fa-wallet"></i>
+          <h4>Easy Payments</h4>
+          <p>Flexible payment plans available</p>
+        </div>
+        <div class="feature-item glass-card">
+          <i class="fas fa-redo"></i>
+          <h4>Free Retakes</h4>
+          <p>Unlimited lesson retakes included</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="section testimonials-section"
+    style="background-image: url('assests/carsimage.webp'); background-size: cover; background-position: center; background-attachment: fixed;">
+    <div class="container">
+      <div class="section-header animate-on-scroll fade-up">
+        <span class="section-tag"><i class="fas fa-quote-left"></i> Testimonials</span>
+        <h2 class="section-title">What Our <span class="gradient-text">Students Say</span></h2>
+        <p class="section-subtitle">Real stories from real students who achieved their driving goals with Trinity.</p>
+      </div>
+      <div class="testimonials-mini-carousel animate-on-scroll fade-up">
+        <button class="mini-carousel-btn mini-carousel-prev" id="miniPrevBtn" aria-label="Previous testimonials">
+          <i class="fas fa-chevron-left"></i>
+        </button>
+        <div class="mini-carousel-track-wrapper">
+          <div class="mini-carousel-track" id="miniCarouselTrack">
+            <!-- Card 1 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Trinity transformed my fear of driving into genuine confidence. Passed my
+                test on the first try!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>Sarah Mitchell</h4>
+                  <span>Category B Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"The motorcycle training was top-notch. Professional instructors who care
+                about your safety and progress."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>James Ochieng</h4>
+                  <span>Category A Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Got my truck license in record time. The instructors really know their stuff!
+                Best driving school in the city."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>Peter Kamau</h4>
+                  <span>Category C Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <p class="testimonial-text">"Excellent PSV training. I now operate my 14-seater matatu with full
+                confidence and professionalism."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>Michael Wanjala</h4>
+                  <span>Category D Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Learning to drive manual was intimidating, but Trinity made it easy. The
+                patience and skill of my instructor was incredible."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>Emily Wambui</h4>
+                  <span>Category B2 Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"TukTuk training was thorough and professional. I feel fully prepared for the
+                road. Highly recommend Trinity!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>David Mwangi</h4>
+                  <span>Category A3 Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 7 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"From day one, the team made me feel comfortable. Now I drive my family around
+                with full confidence. Thank you Trinity!"</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>Linda Njoroge</h4>
+                  <span>Category B1 Graduate</span>
+                </div>
+              </div>
+            </div>
+            <!-- Card 8 -->
+            <div class="mini-testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                  class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"The 33-seater mini bus training was comprehensive. Trinity prepared me for
+                real-world driving conditions perfectly."</p>
+              <div class="testimonial-author">
+                <div class="author-avatar"><i class="fas fa-user-circle"></i></div>
+                <div class="author-info">
+                  <h4>Alex Kiprop</h4>
+                  <span>Category D2 Graduate</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="mini-carousel-btn mini-carousel-next" id="miniNextBtn" aria-label="Next testimonials">
+          <i class="fas fa-chevron-right"></i>
+        </button>
+      </div>
+      <div class="section-cta animate-on-scroll fade-up" style="text-align: center; margin-top: 36px;">
+        <a href="testimonials.html" class="btn btn-secondary"><i class="fas fa-quote-right"></i> <span>Read All
+            Reviews</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== READY TO START CTA ===== -->
+  <section id="cta" class="section cta-journey-section">
+    <div class="cta-journey-bg"></div>
+    <div class="container">
+      <div class="cta-journey-content animate-on-scroll fade-up">
+        <div class="cta-journey-icon">
+          <i class="fas fa-road"></i>
+        </div>
+        <h2>Ready to Start Your <span class="gradient-text">Journey?</span></h2>
+        <p>Whether you're learning to ride a motorcycle, drive a saloon car, operate a truck, or become a professional
+          PSV driver — Trinity Driving School has the perfect program for you.</p>
+        <div class="cta-journey-features">
+          <div class="cta-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Expert Certified Instructors</span>
+          </div>
+          <div class="cta-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Flexible Class Schedules</span>
+          </div>
+          <div class="cta-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>98% First-Time Pass Rate</span>
+          </div>
+          <div class="cta-feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Modern Training Fleet</span>
+          </div>
+        </div>
+        <div class="cta-buttons">
+          <a href="contact.html" class="btn btn-primary"><i class="fas fa-graduation-cap"></i> <span>Enroll
+              Now</span></a>
+          <a href="tel:0722999309" class="btn btn-secondary"><i class="fas fa-phone"></i> <span>Call Us
+              Today</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo">
+            <img src="assests/logo.webp" alt="Trinity Driving School" class="logo-img" />
+            <span class="logo-text">Trinity<span class="logo-accent">DS</span></span>
+          </a>
+          <p>Creating safer roads in Nairobi through quality driver education. NTSA accredited.</p>
+          <div class="footer-socials">
+            <a href="https://www.facebook.com/TrinityDrivingSchool" target="_blank" aria-label="Facebook"><i
+                class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/trinity.driving.school" target="_blank" aria-label="Instagram"><i
+                class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@trinity_driving_school" target="_blank" aria-label="TikTok"><i
+                class="fab fa-tiktok"></i></a>
+            <a href="https://wa.me/254722999309" target="_blank" aria-label="WhatsApp"><i
+                class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-group">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Our Services</a></li>
+            <li><a href="why-us.html">Why Choose Us</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html">Motorcycle (Cat. A)</a></li>
+            <li><a href="services.html">Saloon Cars (Cat. B)</a></li>
+            <li><a href="services.html">Trucks (Cat. C)</a></li>
+            <li><a href="services.html">PSV (Cat. D)</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-group">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:0722999309"><i class="fas fa-phone-alt"></i> 0722 999 309</a></li>
+            <li><a href="mailto:Trinitydriving23@gmail.com"><i class="fas fa-envelope"></i> Email Us</a></li>
+            <li><a href="pricing.html"><i class="fas fa-tags"></i> Pricing</a></li>
+            <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i> Moi Drive, Nairobi</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Trinity Driving School. All rights reserved.</p>
+        <p>Designed with <i class="fas fa-heart" style="color: #4DA8DA;"></i> for safe driving</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+
+</html>

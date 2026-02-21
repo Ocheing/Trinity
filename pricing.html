@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pricing — Trinity Driving School</title>
+    <meta name="description"
+        content="Transparent pricing for all Trinity Driving School programs. Choose the plan that fits your needs and budget." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="index.css" />
+    <link rel="stylesheet" href="pages.css" />
+</head>
+
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <img src="assests/logo.webp" alt="Trinity Driving School" class="logo-img" />
+                <span class="logo-text">Trinity<span class="logo-accent">DS</span></span>
+            </a>
+            <ul id="navLinks" class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="why-us.html" class="nav-link">Why Us</a></li>
+                <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                <li><a href="pricing.html" class="nav-link active">Pricing</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="contact.html" class="nav-cta-btn">Enroll Now</a></li>
+            </ul>
+            <button id="hamburger" class="hamburger" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO BANNER ===== -->
+    <section class="page-hero"
+        style="background-image: url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1920&q=80');">
+        <div class="page-hero-overlay"></div>
+        <div class="page-hero-content">
+            <div class="page-hero-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Pricing</span>
+            </div>
+            <h1 class="page-hero-title">Transparent <span class="gradient-text">Pricing</span></h1>
+            <p class="page-hero-subtitle">No hidden fees. No surprises. Choose the plan that fits your needs and budget.
+            </p>
+        </div>
+        <div class="page-hero-shape">
+            <svg viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M0 120L60 105C120 90 240 60 360 45C480 30 600 30 720 37.5C840 45 960 60 1080 67.5C1200 75 1320 75 1380 75L1440 75V120H1380C1320 120 1200 120 1080 120C960 120 840 120 720 120C600 120 480 120 360 120C240 120 120 120 60 120H0Z"
+                    fill="#061530" />
+            </svg>
+        </div>
+    </section>
+
+    <!-- ===== PRICING CARDS ===== -->
+    <section class="section page-section pricing-main-section">
+        <div class="section-bg-decoration">
+            <div class="bg-circle bg-circle-1"></div>
+            <div class="bg-circle bg-circle-2"></div>
+        </div>
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-up">
+                <span class="section-tag"><i class="fas fa-tags"></i> Plans</span>
+                <h2 class="section-title">Choose Your <span class="gradient-text">Plan</span></h2>
+                <p class="section-subtitle">All plans include PDL, Assessment, and NTSA Exam. Fee payable in
+                    installments.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Category A — Motorcycle -->
+                <div class="pricing-card glass-card animate-on-scroll fade-up" style="--delay: 0.1s">
+                    <div class="pricing-card-header">
+                        <div class="pricing-badge">Category A</div>
+                        <div class="pricing-icon"><i class="fas fa-motorcycle"></i></div>
+                        <h3>Motorcycles</h3>
+                        <p class="pricing-tagline">A2 – Motorcycle | A3 – TukTuk</p>
+                    </div>
+                    <div class="pricing-card-price">
+                        <span class="pricing-currency">KSH</span>
+                        <span class="pricing-amount">7,500</span>
+                        <span class="pricing-period">/ 20 lessons</span>
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fas fa-check-circle"></i> A2 or A3 Course</li>
+                        <li><i class="fas fa-check-circle"></i> 20 Practical Lessons</li>
+                        <li><i class="fas fa-check-circle"></i> PDL Included</li>
+                        <li><i class="fas fa-check-circle"></i> Assessment Included</li>
+                        <li><i class="fas fa-check-circle"></i> NTSA Exam Included</li>
+                        <li><i class="fas fa-check-circle"></i> Safety Gear Provided</li>
+                        <li><i class="fas fa-check-circle"></i> Flexible Scheduling</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary btn-full pricing-btn"><i
+                            class="fas fa-arrow-right"></i> <span>Get Started</span></a>
+                </div>
+
+                <!-- Category B — Saloon Cars (Featured) -->
+                <div class="pricing-card glass-card featured-pricing animate-on-scroll fade-up" style="--delay: 0.2s">
+                    <div class="pricing-card-header">
+                        <div class="pricing-badge featured-pricing-badge">Most Popular</div>
+                        <div class="pricing-icon"><i class="fas fa-car-side"></i></div>
+                        <h3>Saloon Cars</h3>
+                        <p class="pricing-tagline">B1 – Automatic | B2 – Manual</p>
+                    </div>
+                    <div class="pricing-card-price">
+                        <span class="pricing-currency">KSH</span>
+                        <span class="pricing-amount">12,500</span>
+                        <span class="pricing-period">/ 30 lessons</span>
+                    </div>
+                    <div
+                        style="text-align: center; margin: -8px 0 12px; font-size: 0.82rem; color: var(--blue-light); font-weight: 600;">
+                        Combined (B1 + B2): <strong style="color: var(--white);">KSH 14,000</strong>
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fas fa-check-circle"></i> Single Class (B1 or B2) — 30 Lessons</li>
+                        <li><i class="fas fa-check-circle"></i> Combined (B1 + B2) Available</li>
+                        <li><i class="fas fa-check-circle"></i> PDL Included</li>
+                        <li><i class="fas fa-check-circle"></i> Assessment Included</li>
+                        <li><i class="fas fa-check-circle"></i> NTSA Exam Included</li>
+                        <li><i class="fas fa-check-circle"></i> Defensive Driving</li>
+                        <li><i class="fas fa-check-circle"></i> First Aid Basics</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary btn-full pricing-btn"><i
+                            class="fas fa-arrow-right"></i> <span>Get Started</span></a>
+                </div>
+
+                <!-- Category C — Trucks -->
+                <div class="pricing-card glass-card animate-on-scroll fade-up" style="--delay: 0.3s">
+                    <div class="pricing-card-header">
+                        <div class="pricing-badge premium-pricing-badge">Professional</div>
+                        <div class="pricing-icon"><i class="fas fa-truck"></i></div>
+                        <h3>Trucks</h3>
+                        <p class="pricing-tagline">C1 – Light | C2 – Medium</p>
+                    </div>
+                    <div class="pricing-card-price">
+                        <span class="pricing-currency">KSH</span>
+                        <span class="pricing-amount">13,000</span>
+                        <span class="pricing-period">/ course</span>
+                    </div>
+                    <div
+                        style="text-align: center; margin: -8px 0 12px; font-size: 0.82rem; color: var(--blue-light); font-weight: 600;">
+                        Combined (B2 + C1): <strong style="color: var(--white);">KSH 16,000</strong> / 30 lessons
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fas fa-check-circle"></i> C1 Light Trucks — KSH 13,000</li>
+                        <li><i class="fas fa-check-circle"></i> C2 Medium Trucks — KSH 13,000</li>
+                        <li><i class="fas fa-check-circle"></i> PDL Included</li>
+                        <li><i class="fas fa-check-circle"></i> Assessment Included</li>
+                        <li><i class="fas fa-check-circle"></i> NTSA Exam Included</li>
+                        <li><i class="fas fa-check-circle"></i> Commercial Evaluation</li>
+                        <li><i class="fas fa-check-circle"></i> Load Safety Training</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary btn-full pricing-btn"><i
+                            class="fas fa-arrow-right"></i> <span>Get Started</span></a>
+                </div>
+
+                <!-- Category D — PSV -->
+                <div class="pricing-card glass-card animate-on-scroll fade-up" style="--delay: 0.4s">
+                    <div class="pricing-card-header">
+                        <div class="pricing-badge">Category D</div>
+                        <div class="pricing-icon"><i class="fas fa-bus-alt"></i></div>
+                        <h3>PSV</h3>
+                        <p class="pricing-tagline">B3 | D1 | D2 — Any Single Class</p>
+                    </div>
+                    <div class="pricing-card-price">
+                        <span class="pricing-currency">KSH</span>
+                        <span class="pricing-amount">8,500</span>
+                        <span class="pricing-period">/ 20 lessons</span>
+                    </div>
+                    <ul class="pricing-features-list">
+                        <li><i class="fas fa-check-circle"></i> B3 Pro 7-Seater / D1 14-Seater / D2 33-Seater</li>
+                        <li><i class="fas fa-check-circle"></i> 20 Practical Lessons</li>
+                        <li><i class="fas fa-check-circle"></i> PDL Included</li>
+                        <li><i class="fas fa-check-circle"></i> Assessment Included</li>
+                        <li><i class="fas fa-check-circle"></i> NTSA Exam Included</li>
+                        <li><i class="fas fa-check-circle"></i> Passenger Relations</li>
+                        <li><i class="fas fa-check-circle"></i> PSV Regulations</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-primary btn-full pricing-btn"><i
+                            class="fas fa-arrow-right"></i> <span>Get Started</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== COMPARE SECTION ===== -->
+    <section class="section page-section"
+        style="background-image: url('https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=1920&q=80'); background-size: cover; background-position: center; background-attachment: fixed;">
+        <div class="story-section-overlay"></div>
+        <div class="container" style="position: relative; z-index: 2;">
+            <div class="section-header animate-on-scroll fade-up">
+                <span class="section-tag"><i class="fas fa-balance-scale"></i> Comparison</span>
+                <h2 class="section-title">Plan <span class="gradient-text">Comparison</span></h2>
+            </div>
+            <div class="comparison-table-wrapper glass-card animate-on-scroll fade-up" style="--delay: 0.1s">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Cat. A</th>
+                            <th class="featured-col">Cat. B</th>
+                            <th>Cat. C</th>
+                            <th>Cat. D</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Lessons</td>
+                            <td>20</td>
+                            <td class="featured-col">30</td>
+                            <td>Variable</td>
+                            <td>20</td>
+                        </tr>
+                        <tr>
+                            <td>PDL Included</td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td class="featured-col"><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Assessment</td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td class="featured-col"><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>NTSA Exam</td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td class="featured-col"><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Defensive Driving</td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td class="featured-col"><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                        </tr>
+                        <tr>
+                            <td>First Aid Basics</td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td class="featured-col"><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Safety Gear</td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td class="featured-col"><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                        </tr>
+                        <tr>
+                            <td>Load Safety Training</td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td class="featured-col"><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                        </tr>
+                        <tr>
+                            <td>PSV Regulations</td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td class="featured-col"><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-minus text-gray"></i></td>
+                            <td><i class="fas fa-check text-green"></i></td>
+                        </tr>
+                        <tr class="price-row">
+                            <td><strong>Starting Price</strong></td>
+                            <td><strong>KSH 7,500</strong></td>
+                            <td class="featured-col"><strong>KSH 12,500</strong></td>
+                            <td><strong>KSH 13,000</strong></td>
+                            <td><strong>KSH 8,500</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section page-section">
+        <div class="section-bg-decoration">
+            <div class="bg-circle bg-circle-3"></div>
+            <div class="bg-circle bg-circle-4"></div>
+        </div>
+        <div class="container">
+            <div class="section-header animate-on-scroll fade-up">
+                <span class="section-tag"><i class="fas fa-question-circle"></i> FAQ</span>
+                <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item glass-card animate-on-scroll fade-up" style="--delay: 0.1s">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>What is included in the fee?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>All our packages include PDL (Provisional Driving License), Assessment, and the NTSA Exam
+                            fee. There are no hidden charges — the price you see is the full price.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll fade-up" style="--delay: 0.15s">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>Can I pay in installments?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer flexible payment plans for all our packages. You can pay your fees in
+                            manageable installments. Contact our team to set up a payment plan that works for you.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll fade-up" style="--delay: 0.2s">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>What's the difference between B1 and B2?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>B1 is for Automatic Transmission vehicles and B2 is for Manual Transmission vehicles. You can
+                            enroll in a single class (KSH 12,500) or take the combined package for both at KSH 14,000.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll fade-up" style="--delay: 0.25s">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>Can I combine categories?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! For example, you can take the B2 + C1 combined package (Light Vehicle Manual + Light
+                            Truck) for KSH 16,000 with 30 lessons. Contact us to discuss bundle options.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card animate-on-scroll fade-up" style="--delay: 0.3s">
+                    <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+                        <span>How do I get started?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Simply call us on 0722 999 309 or visit our office on Moi Drive, Nairobi. We'll help you
+                            choose the right category, process your PDL, and schedule your first lesson.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA BANNER ===== -->
+    <section class="cta-banner"
+        style="background-image: url('https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=1920&q=80');">
+        <div class="cta-banner-overlay"></div>
+        <div class="container cta-banner-content">
+            <h2 class="animate-on-scroll fade-up">Ready to Get <span class="gradient-text">Started?</span></h2>
+            <p class="animate-on-scroll fade-up" style="--delay: 0.1s">Choose your category and start your driving
+                journey
+                today. Fee payable in installments!</p>
+            <div class="cta-buttons animate-on-scroll fade-up" style="--delay: 0.2s">
+                <a href="contact.html" class="btn btn-primary"><i class="fas fa-graduation-cap"></i> <span>Enroll
+                        Now</span></a>
+                <a href="tel:0722999309" class="btn btn-secondary"><i class="fas fa-phone"></i> <span>0722 999
+                        309</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="nav-logo">
+                        <img src="assests/logo.webp" alt="Trinity Driving School" class="logo-img" />
+                        <span class="logo-text">Trinity<span class="logo-accent">DS</span></span>
+                    </a>
+                    <p>Creating safer roads in Nairobi through quality driver education. NTSA accredited.</p>
+                    <div class="footer-socials">
+                        <a href="https://www.facebook.com/TrinityDrivingSchool" target="_blank" aria-label="Facebook"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/trinity.driving.school" target="_blank"
+                            aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@trinity_driving_school" target="_blank" aria-label="TikTok"><i
+                                class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/254722999309" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="why-us.html">Why Choose Us</a></li>
+                        <li><a href="testimonials.html">Testimonials</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Motorcycle (Cat. A)</a></li>
+                        <li><a href="services.html">Saloon Cars (Cat. B)</a></li>
+                        <li><a href="services.html">Trucks (Cat. C)</a></li>
+                        <li><a href="services.html">PSV (Cat. D)</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-group">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:0722999309"><i class="fas fa-phone-alt"></i> 0722 999 309</a></li>
+                        <li><a href="mailto:Trinitydriving23@gmail.com"><i class="fas fa-envelope"></i> Email Us</a>
+                        </li>
+                        <li><a href="pricing.html"><i class="fas fa-tags"></i> Pricing</a></li>
+                        <li><a href="contact.html"><i class="fas fa-map-marker-alt"></i> Moi Drive, Nairobi</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Trinity Driving School. All rights reserved.</p>
+                <p>Designed with <i class="fas fa-heart" style="color: #4DA8DA;"></i> for safe driving</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="pages.js"></script>
+</body>
+
+</html>
